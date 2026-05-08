@@ -1,0 +1,56 @@
+{
+  "name": "@navios-sdk/web",
+  "version": "1.2.0",
+  "description": "Browser maps SDK with MapLibre GL — the open source Google Maps alternative",
+  "license": "MIT",
+  "author": "naviOS <hello@openai4africa.org> (https://openai4africa.org)",
+  "homepage": "https://openai4africa.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OpenAI4Africa/navios.git",
+    "directory": "packages/web"
+  },
+  "bugs": {
+    "url": "https://github.com/OpenAI4Africa/navios/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./navios-sw.js": "./dist/navios-sw.global.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "dependencies": {
+    "@navios-sdk/core": "workspace:*"
+  },
+  "peerDependencies": {
+    "maplibre-gl": ">=4.0.0"
+  },
+  "devDependencies": {
+    "maplibre-gl": "^4.5.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": [
+    "maps", "maplibre", "routing", "geocoding",
+    "openstreetmap", "navigation", "google-maps-alternative",
+    "interactive-maps", "vector-tiles", "offline-maps",
+    "service-worker", "no-api-key", "typescript"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "@navios-sdk/core",
+  "version": "1.1.0",
+  "description": "Pure TypeScript maps SDK — routing, geocoding, and autocomplete with zero dependencies",
+  "license": "MIT",
+  "author": "naviOS <hello@openai4africa.org> (https://openai4africa.org)",
+  "homepage": "https://openai4africa.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OpenAI4Africa/navios.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/OpenAI4Africa/navios/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./route": {
+      "import": "./dist/route.js",
+      "types": "./dist/route.d.ts"
+    },
+    "./geocode": {
+      "import": "./dist/geocode.js",
+      "types": "./dist/geocode.d.ts"
+    },
+    "./autocomplete": {
+      "import": "./dist/autocomplete.js",
+      "types": "./dist/autocomplete.d.ts"
+    },
+    "./errors": {
+      "import": "./dist/errors.js",
+      "types": "./dist/errors.d.ts"
+    },
+    "./cache": {
+      "import": "./dist/cache.js",
+      "types": "./dist/cache.d.ts"
+    },
+    "./queue": {
+      "import": "./dist/queue.js",
+      "types": "./dist/queue.d.ts"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "keywords": [
+    "maps", "routing", "geocoding", "valhalla", "nominatim",
+    "openstreetmap", "navigation", "google-maps-alternative",
+    "directions", "turn-by-turn", "osm", "no-api-key", "typescript"
+  ]
+}

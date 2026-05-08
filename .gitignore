@@ -1,0 +1,40 @@
+node_modules
+dist
+.next
+.turbo
+target
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+.envrc
+.direnv/
+
+# Secrets and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.csr
+*.jks
+id_rsa*
+*.keystore
+.credentials/
+.secrets/
+secrets/
+*.secret
+*.secrets
+.npmrc
+.pnpmrc
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Coverage and debug
+coverage/
+*.lcov
+*.log

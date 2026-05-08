@@ -1,0 +1,16 @@
+{
+  "name": "navios",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "bash dev.sh",
+    "build": "turbo build",
+    "test": "turbo test",
+    "analyze": "turbo build && npx source-map-explorer packages/core/dist/*.js packages/web/dist/*.js"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.0",
+    "typescript": "^5.7.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}

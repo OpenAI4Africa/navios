@@ -1,0 +1,8 @@
+services:
+  navios:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      RUST_LOG: "navios=info,tower_http=info"
+    restart: unless-stopped

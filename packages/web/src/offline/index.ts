@@ -1,0 +1,5 @@
+export { IndexedDBAdapter } from './idb-adapter'
+export { OfflineManager } from './manager'
+export { precacheRegion, estimateTileCount } from './precache'
+export type { PrecacheOptions, PrecacheResult, Bounds } from './precache'
+export type { ReplayResult } from './manager'
